@@ -1,0 +1,9 @@
+{
+  "name": "risk-management-library",
+  "private": true,
+  "workspaces": [
+    "base/*",
+    "packages/*"
+  ],
+  "packageManager": "yarn@4.12.0"
+}
